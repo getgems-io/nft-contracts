@@ -20,6 +20,8 @@ Schema https://api.getgems.io/public-api/docs.json
 
 *The basic principles and approaches for working with the API are described* [HERE](https://github.com/getgems-io/nft-contracts/blob/main/docs/how-to-use-api-en.md)
 
+An experimental [Telegram-native gift market interoperability proposal](telegram-market-integration/README.md) describes a possible partner contract; it is not an available API.
+
 ## How to get an API key?
 
 Go to https://getgems.io/public-api and login using TON Connect.
