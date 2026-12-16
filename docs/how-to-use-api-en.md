@@ -1,8 +1,22 @@
 # Getgems Public API
 
-This documentation describes the main usage scenarios for the **Getgems Public API**, primarily the methods available in the `ReadApi` section.
+You can purchase API access here: https://getgems.io/public-api
 
-You can purchase API access here: _[https://getgems.io/public-api]_.
+This API provides information about all NFTs on the TON blockchain, including Telegram gifts, usernames and anonymous numbers. You can also get collection floor prices, sales history, information about offers on NFTs and other data.
+
+If you need to continuously receive up-to-date data or updates, use the approaches described in the "Building a Trading Bot" and "Other Usage Scenarios" sections.
+
+Do not use a "download all NFTs on sale once a minute" approach: the API limits will never be enough for it. Only about 10% of NFTs listed for sale are updated each day. The API provides methods for receiving NFT updates (listings and purchases); use them to keep your local database in sync.
+
+Methods for reading updates (purchases, listings, NFT mints):
+
+- `/v1/collection/history/{collectionAddress}` — updates in a specific NFT collection;
+- `/v1/nfts/history/gifts` — updates in all Telegram gift collections;
+- `/v1/nfts/history` — updates in all collections on Getgems. If you want to track many collections, this is simpler than calling `/v1/collection/history/{collectionAddress}` for dozens of different addresses. Just ignore updates from collections you are not interested in.
+
+Besides listings and sales, NFTs can also be updated because of metadata changes. If you need to know about any NFT updates, use the `/v1/nfts/updates` method. It returns NFT objects without describing what exactly has changed. This is useful for services that display NFT images or names.
+
+To track offer updates, use the `/v1/offers/updates` method. It returns the offer object whenever it is updated for any reason: for example, an NFT was bought with the offer, or the offer was just created or cancelled.
 
 ## Important Notes
 
