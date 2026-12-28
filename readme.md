@@ -25,6 +25,12 @@ getgems is not responsible for users who use it for the purpose of deception. To
 
 ### Actual sale contracts supported by getgems.io
 
+#### [NftListing.tolk](https://github.com/crazyministr/nft-listing-contract/blob/master/contracts/NftListing.tolk) (beta testing)
+- base64(ytIjv07V+41tyog5a3mtMBL/dzhnYf3kYXVLaV+hFzk= )
+- hex(cad223bf4ed5fb8d6dca88396b79ad3012ff77386761fde461754b695fa11739)
+- example mainnet https://tonviewer.com/EQC9-QKYj2MEwSlB1JK5f5orrtQoHH2mRgPk2Ycv0P-TJ1mX
+- example testnet --
+
 #### [nft-auction-v4r1.func](packages/contracts/sources/nft-auction-v4r1.func)
 - code hash base64(zlp4U06qps7tja/UhtB262CpsNbb+1Nnb2YmScBomVY=)
 - code hash hex(ce5a78534eaaa6ceed8dafd486d076eb60a9b0d6dbfb53676f662649c0689956)
