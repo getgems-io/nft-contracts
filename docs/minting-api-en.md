@@ -82,6 +82,9 @@ curl -X 'GET' \
   -H 'accept: application/json' \
   -H 'Authorization: {{authorization}}'
 ```
+host: api.getgems.io
+collectionAddress: EQAhFgPuuzas3geGR6AQ0MuI-0bY_Uf7Wt5AKsGRSzpumIw-
+authorization: 1797683153279-mainnet-50953-a-cHjocQhetLL9JRzbS3VgshnSSqXEb2d15sEWOmFG7mR5SjlW
 
 If the API responds with `"status": "ready"`, the NFT has been created and is available on the blockchain. If it responds with "status": "in_queue", the NFT has not yet been created but the request is accepted.
 
