@@ -98,6 +98,10 @@ If the API responds with `"status": "ready"`, the NFT has been created and is av
 }
 ```
 
+host: api.getgems.io
+collectionAddress: EQBum6h2dUZ9c2gKByIzvcaE5iptJaBYBPxnqY8sDTn1ztg6
+authorization: 1797801677189-mainnet-51052-a-Lp3VDpgqfvmJg0WEkP4ET8Ec59L0LVTSsqVrHUuqcXCIUxUX
+
 ### Possible errors
 
 - You need to top up your wallet
