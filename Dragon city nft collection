@@ -1,0 +1,48 @@
+{
+  "image": "https://s.getgems.io/nft/b/c/6b2846b54dc5e343856bf8a2/1797802892/image.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common (500), Rare (300), Epic (120), Legendary (60), Mythic (19), 1/1 Genesis (1)"
+    },
+    {
+      "trait_type": "Package",
+      "value": "Ember Hatchling (500), Crystal Wing (300), Sapphire Guardian (120), Golden Sovereign (60), Crystal Fire King (19), The First Dragon (1)"
+    },
+    {
+      "trait_type": "Dragon Color",
+      "value": "Ember Red (250), Midnight Blue (200), Sapphire (180), Obsidian Black (150), Golden (120), Crystal White (70), Aurora Prism (30)"
+    },
+    {
+      "trait_type": "Breath",
+      "value": "Orange Ember Fire (350), Golden Flame (250), Sapphire Flame (200), Blue Crystal Fire (150), Prism Crystal Nova (50)"
+    },
+    {
+      "trait_type": "Wings",
+      "value": "Ember Wings (300), Midnight Wings (250), Sapphire Crystal Wings (200), Golden Sovereign Wings (150), Aurora Crystal Wings (100)"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Ember Orange (300), Molten Gold (250), Sapphire Blue (200), Crystal Cyan (150), Genesis Prism (100)"
+    },
+    {
+      "trait_type": "Horns",
+      "value": "Young Horns (300), Curved Gold Horns (250), Crystal Horns (200), Crown Horns (150), Genesis Crown (100)"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sunset City (250), Waterfall Bridges (200), Floating Islands (180), Sapphire Towers (150), Crystal Night (120), Golden Dawn (70), Genesis Eclipse (30)"
+    },
+    {
+      "trait_type": "City District",
+      "value": "Ember District (250), River District (200), Bridge District (180), Sapphire District (150), Floating District (120), Sovereign District (70), Genesis Throne (30)"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "None (400), Ember Sparks (250), Blue Crystal Shards (200), Golden Halo (100), Prism Nova Aura (50)"
+    }
+  ],
+  "description": "# dragon-city-nft\n\n![dragon-city-nft](assets/collection.png)\n\n> Where Empires Are Forged in Crystal Fire\n\nBeneath a burning sunset, an ancient dragon awakens above a city built between waterfalls, floating islands, and sapphire towers. Its blue crystal fire does not destroy — it awakens.\n\n**Dragon City** is a limited collection of **1,000 fantasy NFTs** on TON Testnet, where every dragon guards a district of the crystal empire — from the Ember Hatchlings of the river streets to the Crystal Fire Kings of the floating throne.\n\nEnter the city. Claim your dragon. Rule the crystal sky.\n\n**Short version (for marketplaces):**\n> 1,000 dragons. One crystal city. Forged in blue crystal fire on TON.",
+  "marketplace": "getgems.io",
+  "name": "Dragon City Nft"
+}
